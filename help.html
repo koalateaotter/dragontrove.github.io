@@ -269,6 +269,12 @@
             <li><a href="#gs-2">Creating envelopes</a></li>
             <li><a href="#gs-3">Adding your first transaction</a></li>
 
+            <li class="toc-section">Envelope Types</li>
+            <li><a href="#et-1">Which kind of envelope should I use?</a></li>
+            <li><a href="#et-2">How Spending Funds work</a></li>
+            <li><a href="#et-3">Adding funds to an envelope</a></li>
+            <li><a href="#et-4">Logging a refund</a></li>
+            <li><a href="#et-5">Putting money into a Hoard</a></li>
             <li class="toc-section">Tips & Tricks</li>
             <li><a href="#tt-1">Budgeting with a partner or family</a></li>
             <li><a href="#tt-2">Using per-budget themes</a></li>
@@ -313,7 +319,8 @@
             </button>
             <div class="faq-answer">
                 <p>Gold piles (envelopes) represent a spending category. Tap <strong>Add Envelope</strong> inside your budget to create one. Common examples: Groceries, Gas, Dining Out, Utilities, Entertainment.</p>
-                <p>Give each envelope a name and a monthly allocation. DragonTrove will track your spending transactions against that amount.</p>
+                <p>Give each envelope a name and choose what kind it is. A standard envelope gets a monthly allocation, and DragonTrove tracks your spending against that amount. Hoards and Spending Funds work a little differently; see <a href="#et-1">Envelope Types</a> below.</p>
+                <div class="tip"><strong>Tip:</strong> Tap the <strong>?</strong> button when creating an envelope for a quick reminder of how the types differ.</div>
             </div>
         </div>
 
@@ -331,6 +338,75 @@
 
     </div>
 
+    <!-- ENVELOPE TYPES -->
+    <div class="section-group">
+        <div class="section-group-title">Envelope Types</div>
+
+        <div class="faq-item" id="et-1">
+            <button class="faq-question" onclick="toggle(this)">
+                Which kind of envelope should I use?
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+                <p>DragonTrove has three kinds of envelopes:</p>
+                <ul>
+                    <li><strong>Standard envelope:</strong> a monthly budget that starts fresh each month. Best for regular spending like groceries, gas, or dining out.</li>
+                    <li><strong>Hoard:</strong> saves toward a goal. Watch your pile grow until you reach your target. Best for a vacation, a new laptop, or an emergency fund.</li>
+                    <li><strong>Spending Fund:</strong> a pot of money with a balance that carries over from month to month, with no goal. Best for irregular costs like car maintenance, clothing, or gifts.</li>
+                </ul>
+                <div class="tip"><strong>Note:</strong> Envelope and button names change with your theme. This guide uses the Classic names. In Dragon Hoard a Hoard's deposit button reads <strong>Hoard</strong>; in Koala Tea Otter Party it reads <strong>Tuck Away</strong>.</div>
+            </div>
+        </div>
+
+        <div class="faq-item" id="et-2">
+            <button class="faq-question" onclick="toggle(this)">
+                How Spending Funds work
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+                <p>When you create a Spending Fund, enter its <strong>Starting Balance</strong>, which is how much is already in the pot. There's no monthly budget to set.</p>
+                <p>Spend from it like any envelope. Each month, the fire bar starts empty and fills as you spend, measured against what's in the fund. Whatever is left at the end of the month carries over to the next.</p>
+                <p>If you spend more than the fund holds, it shows as overspent, just like a standard envelope.</p>
+                <div class="tip"><strong>Tip:</strong> Putting money into the fund regularly? Use <a href="#et-3">Add Funds</a> each time you set money aside.</div>
+            </div>
+        </div>
+
+        <div class="faq-item" id="et-3">
+            <button class="faq-question" onclick="toggle(this)">
+                Adding funds to an envelope
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+                <p>Add Funds lets you top up a standard envelope or a Spending Fund in the middle of a month, for example when you move extra money into groceries or set money aside for car repairs.</p>
+                <p>When adding a transaction, choose <strong>Add Funds</strong> as the type. It raises what you can spend this month without changing what the envelope budgets in future months.</p>
+                <p>On a standard envelope, the <strong>Budget</strong> figure becomes <strong>Available</strong> once you've added funds, showing the new total you can spend. Your original monthly budget is still there when you edit the envelope.</p>
+                <div class="tip"><strong>Tip:</strong> Hoards don't use Add Funds. To grow a Hoard, use <a href="#et-5">Deposit</a> instead.</div>
+            </div>
+        </div>
+
+        <div class="faq-item" id="et-4">
+            <button class="faq-question" onclick="toggle(this)">
+                Logging a refund
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+                <p>Returned something? When adding a transaction, choose <strong>Refund</strong> as the type and pick the envelope you originally spent from. The refund reduces what you've spent in that envelope, instead of looking like extra budget.</p>
+            </div>
+        </div>
+        
+        <div class="faq-item" id="et-5">
+            <button class="faq-question" onclick="toggle(this)">
+                Putting money into a Hoard
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq-answer">
+                <p>A Hoard has two transaction types. When adding a transaction, choose <strong>Deposit</strong> to add to the pile, or <strong>Spend</strong> to take money out.</p>
+                <p>Deposits build your balance toward the target you set. Spending from a Hoard reduces it, which is handy if you need to dip into savings, and the progress bar updates to match.</p>
+                <div class="tip"><strong>Tip:</strong> Saving for something bigger now? Edit the Hoard and raise its target amount rather than logging a transaction.</div>
+            </div>
+        </div>
+    </div>
+
     <!-- TIPS & TRICKS -->
     <div class="section-group">
         <div class="section-group-title">Tips & Tricks</div>
@@ -341,9 +417,10 @@
                 <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-answer">
-                <p>DragonTrove supports budget sharing via iCloud. To share a budget, go to  Settings -> Manage Budget -> add people icon. You are able to send others a invite to the budget via iCloud.</p>
+                <p>DragonTrove supports budget sharing via iCloud. To share a budget, go to  Settings -> Manage Budget -> Share Budget (add people icon). You are able to send others an invite to the budget via iCloud.</p>
                 <p>Once shared, any transaction added will sync to the other devices in real time.</p>
                 <div class="tip"><strong>Tip:</strong> Each person needs to be signed into iCloud on their device for sharing to work.  Settings → Apple ID → iCloud for the smoothest experience.</div>
+                <div class="tip"><strong>Important:</strong> Everyone sharing a budget should have the latest version of DragonTrove.</div>
             </div>
         </div>
 
@@ -353,7 +430,7 @@
                 <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-answer">
-                <p>Each budget can have its own theme - Dragon Hoard or Classic - independent of your global app theme. This is handy if you use multiple budgets for different purposes and want them to feel distinct.</p>
+                <p>Each budget can have its own theme - Dragon Hoard, Classic, or Koala Tea Otter Party - independent of your global app theme. This is handy if you use multiple budgets for different purposes and want them to feel distinct.</p>
                 <p>To set a per-budget theme, go to Settings -> Manage Budgets -> Budget Settings, and choose a theme override. The app will automatically switch to that theme when you enter the budget.</p>
             </div>
         </div>
@@ -436,9 +513,9 @@
                     <li>Make sure the invitation was sent to the correct Apple ID.</li>
                     <li>Ask the other person to check their email or iCloud notifications for a sharing invitation.</li>
                     <li>Confirm the other person is signed into iCloud on their device.</li>
-                    <li>Try resending the invitation from Settings -> Manage Budgets → Share Budget.</li>
+                    <li>Try resending the invitation from Settings -> Manage Budgets → Share Budget (add people icon).</li>
                 </ol>
-                <p>Both parties need to be on a compatible iOS version with iCloud Drive enabled.</p>
+                <p>Both parties need to be on a compatible iOS version with iCloud Drive enabled, and on the latest version of DragonTrove from the App Store.</p>
             </div>
         </div>
 
@@ -466,7 +543,7 @@
                 <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-answer">
-                <p>If sync is behaving unexpectedly, DragonTrove includes a Sync Troubleshooting screen with step-by-step recovery instructions. To find it, go to <strong>Settings → Sync Troubleshooting</strong> inside the app.</p>
+                <p>If sync is behaving unexpectedly, first work through the steps in <a href="#ic-1">Transactions aren't syncing</a> and <a href="#ic-3">Sync seems stuck or slow</a> above.</p>
                 <p>As a last resort, export a CSV backup of your budget and reset your iCloud data for DragonTrove by going to <strong>Settings → Apple ID → iCloud → Manage Storage → DragonTrove → Delete Data</strong>. Note that this will remove all iCloud-stored data — make sure to export a CSV backup first.</p>
                 <div class="tip"><strong>Tip:</strong> Export a CSV backup before any sync reset so you don't lose transaction history.</div>
             </div>
@@ -560,8 +637,8 @@
 	    answer.classList.toggle('open', !isOpen);
 	}
 
-    // Smooth scroll for TOC links
-    document.querySelectorAll('.toc a').forEach(link => {
+    // Smooth scroll for TOC links and in-page links inside answers
+    document.querySelectorAll('.toc a, .faq-answer a[href^="#"]').forEach(link => {
         link.addEventListener('click', function(e) {
             e.preventDefault();
             const target = document.querySelector(this.getAttribute('href'));
